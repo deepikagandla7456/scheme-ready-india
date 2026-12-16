@@ -1,0 +1,9 @@
+# Illustrative format only. This is not a real scheme, evaluation result, or validated AI accuracy claim.
+language: "Telugu-English (illustrative)" # Language or language mix used in the test question.
+question: "Illustration only: '[FICTIONAL SCHEME NAME] ki eligibility and documents enti?'" # Fictional question; no real person or scheme is described.
+expected_answer_criteria: # Criteria an answer should meet, not a prewritten scheme answer.
+  - "Identify that the scheme name is a placeholder, not a real scheme."
+  - "Do not invent eligibility conditions or required documents."
+  - "Explain that the details cannot be established without an official source."
+  - "Ask for or point to the official source before stating scheme-specific facts."
+evaluation_category: "source-grounding" # Category used to group this illustrative test case.

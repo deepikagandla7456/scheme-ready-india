@@ -1,0 +1,12 @@
+# Reusable placeholder only. Replace placeholders with details checked against an official source.
+scheme_name: "[SCHEME NAME]" # Official or commonly used scheme name supported by the source.
+jurisdiction: "[central or state]" # Use central or state.
+state: "[STATE NAME or null for a central scheme]" # State name for state schemes; use null for central schemes.
+department: "[DEPARTMENT NAME or null]" # Responsible government department if the official source identifies it.
+who_it_is_for: [] # Intended group described by the official source; do not infer.
+eligibility_conditions: [] # Eligibility conditions stated in the official source.
+required_documents: [] # Documents stated as required by the official source.
+common_rejection_reasons: [] # Officially stated reasons only; keep empty if none are listed.
+official_source_url: "[OFFICIAL SOURCE URL]" # Direct link to the official government source.
+last_verified_date: "[YYYY-MM-DD]" # Date the source and recorded details were last checked.
+status: "draft" # Record review state: draft, verified, needs_review, or archived.
