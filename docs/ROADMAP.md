@@ -1,31 +1,45 @@
 # Roadmap
 
-The static website and project documentation are **implemented**. Scheme data discovery, eligibility guidance, document explanations, and AI evaluation remain **planned**. A larger change should start with an issue.
+## 1. Project foundation and repository structure
 
-## Phase 1: Foundation
+The project is establishing clear documentation, contribution paths, review templates, and a static website. Reusable scheme and evaluation formats support source-aware work.
 
-- **Implemented:** Establish project overview, architecture, and contribution guidance.
-- **Implemented:** Add issue and pull request templates.
-- **Implemented:** Define proposed scheme and IndicEval YAML formats.
-- **Implemented:** Prepare an illustrative evaluation test case.
-- **Implemented:** Build the static informational website.
+Development directions include:
 
-## Phase 2: Core development
+- Keep project language consistent.
+- Improve the static website and accessibility.
+- Maintain practical contribution and security guidance.
+- Preserve placeholders and fictional safeguards.
 
-- **Planned:** Agree on a review process for scheme records and official source links.
-- **Planned:** Add scheme records only when contributors can cite and check official sources.
-- **Planned:** Draft clear explanations for eligibility, documents, and missing information.
+## 2. Scheme information and guidance workflows
 
-## Phase 3: Evaluation improvements
+This phase focuses on source-based scheme information and connected guidance workflows.
 
-- **Planned:** Propose IndicEval cases for Indian languages and code-mixed questions.
-- **Planned:** Define a repeatable process for evaluating answers against scheme references.
-- **Planned:** Add regression cases for unsupported claims, missing evidence, and language handling.
-- **Planned:** Report results only after an evaluation has actually been run and reviewed.
+Development directions include:
 
-## Phase 4: Future expansion
+- Review official central and state government sources.
+- Add scheme records with source links and verification dates.
+- Draft eligibility and document guidance from cited information.
+- Improve missing-information checks.
 
-- **Planned:** Invite contributors to cover additional states and central schemes.
-- **Planned:** Improve language coverage and test case variety.
-- **Planned:** Review older source links and record verification dates.
-- **Planned:** Consider new work through issues, with scope and evidence agreed before implementation.
+## 3. Multilingual AI guidance and answer evaluation
+
+This phase focuses on language-aware guidance and source-based evaluation.
+
+Development directions include:
+
+- Develop AI answer test cases for Indian languages.
+- Include Telugu-English code-mixed questions.
+- Compare AI answers against scheme reference information.
+- Check source support, consistency, unsupported claims, and missing evidence.
+
+## 4. Testing, language coverage, and expansion
+
+This phase focuses on coverage and repeatable testing.
+
+Development directions include:
+
+- Expand central and state scheme coverage.
+- Increase language and test case variety.
+- Review source links and verification dates.
+- Improve repeatable testing and documentation.

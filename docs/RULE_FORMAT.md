@@ -1,6 +1,6 @@
 # Scheme Record Format
 
-This document describes a **proposed** YAML format for scheme records. No real scheme record is included yet. Each contribution must be supported by an official government source. Do not guess missing details.
+This document describes the YAML format for scheme records. It does not define a working backend or data service. Each contribution must be supported by an official government source. Do not guess or invent missing details.
 
 ## Fields
 

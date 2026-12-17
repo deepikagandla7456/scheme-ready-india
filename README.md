@@ -2,81 +2,90 @@
 
 > Making Indian government schemes easier to discover, check eligibility for, and understand document requirements before applying, while testing AI accuracy across Indian languages.
 
-[Visit the deployed website](https://scheme-ready-india.vercel.app/)
+[Visit the website](https://scheme-ready-india.vercel.app/)
 
-## What is SchemeReady India
+## About SchemeReady India
 
-SchemeReady India is an independent open-source project. It is not a government platform and does not approve or submit applications or verify government records. The project has two planned modules: SchemeReady and IndicEval.
+SchemeReady India is an independent open-source project. It is designed to bring scheme discovery, eligibility guidance, document guidance, missing-information checks, multilingual AI guidance, and answer evaluation into one connected system.
 
-## The problem
+Scheme reference information provides the basis for guidance and for comparing AI-generated answers. The project does not submit applications, guarantee eligibility or benefits, verify government records, or represent an official government service.
 
-Scheme information can be spread across many official sources. People may find it hard to understand eligibility, prepare documents, or find guidance in a familiar language. AI answers also need to be checked against reliable information.
+## Problem
 
-## Vision and objectives
+Government scheme information can be spread across central and state sources. People may need to interpret eligibility conditions, find document requirements, and identify missing details before applying. AI guidance can also contain unsupported or inconsistent statements.
 
-The vision is to make Indian government schemes easier to discover, understand, and prepare for, while testing AI answers across Indian languages.
+## Project goals
 
 The project aims to:
 
-- Organize central and state scheme information with official source links.
-- Explain eligibility and document requirements in plain language.
-- Help people identify information they still need to confirm.
-- Build IndicEval test cases that check AI answers against scheme references.
+- Make central and state government schemes easier to discover.
+- Explain eligibility and document requirements using scheme reference information.
+- Help people identify information that may be missing.
+- Support questions in Indian languages and Telugu-English code-mixed language.
+- Compare AI-generated answers against scheme reference information.
+- Keep official sources visible and distinguish them from AI guidance.
 
-## SchemeReady
+## How the system works
 
-**Planned:** SchemeReady will help people find schemes, understand eligibility, review document requirements, and notice missing information. Scheme details will need official government sources. It will not submit applications or verify government records.
+1. A person discovers a relevant central or state scheme.
+2. Scheme reference information provides the basis for understanding the scheme.
+3. The system is designed to guide the person through eligibility requirements.
+4. It explains documents associated with the scheme.
+5. It helps identify information that may be missing.
+6. A person can ask questions in supported Indian languages.
+7. AI-generated answers can be evaluated against scheme reference information for accuracy, consistency, and source support.
 
-## IndicEval
+Scheme reference information remains the central evidence source. This workflow does not create an application or contact a government authority.
 
-**Planned:** IndicEval will test AI answers about schemes in Indian languages, including Telugu-English code-mixed questions. Its test cases will compare answers with SchemeReady scheme data as the reference. No evaluation runner or validated results exist yet.
+## Core capabilities
 
-## How the proposed system works
+- Scheme discovery
+- Eligibility guidance
+- Document requirement guidance
+- Missing-information checks
+- Multilingual AI guidance
+- Answer evaluation against scheme references
 
-1. Contributors prepare scheme references from official sources.
-2. SchemeReady uses those references to present proposed scheme guidance.
-3. IndicEval uses the same references to check proposed AI answers.
-4. Users confirm current details on the relevant official government website.
+These are connected parts of one system. "SchemeReady" and "IndicEval" may be used as internal work-area labels. They are not separate products.
 
-These are planned product steps. Only the static website and project documentation are implemented.
+## Unified system architecture
 
-## Current status
+Scheme reference information is the centre of the architecture. A person uses it to discover schemes and ask questions in Indian languages. Official government sources feed the reference information, which supports discovery and guidance. Answer evaluation compares AI-generated answers with the reference information.
 
-| Exists today | Planned |
-| --- | --- |
-| Static HTML, CSS, and JavaScript website, deployed on [Vercel](https://scheme-ready-india.vercel.app/) | Scheme discovery, eligibility guidance, document explanations, and a backend |
-| Project documentation and contribution guidance | A rules engine; none exists yet |
-| Issue templates, pull request template, and reusable YAML templates | A reviewed central and state scheme dataset; no scheme dataset exists yet |
-| One clearly fictional IndicEval sample case | Indic-language datasets and an evaluation runner; no runner or evaluation results exist yet |
+See [Architecture](docs/ARCHITECTURE.md) for the system design and diagram.
 
-The sample case is an illustration, not a real scheme or an evaluation result. AI accuracy has not been validated.
-No rules engine, evaluation runner, or scheme dataset exists yet.
+## Example user journey
 
-## Planned features
+The following is fictional. It is an illustration only and does not describe real scheme rules.
 
-- Browse central and state scheme references.
-- Review eligibility and required documents from official sources.
-- Identify information a person may need to confirm before applying.
-- Build language-aware IndicEval datasets and regression test cases.
-- Check AI answers against SchemeReady references.
+Ananya Sharma is an illustrative name for a person exploring a fictional scheme. She searches a central scheme area and selects a placeholder record. The system points her to the fictional record's source notes, eligibility questions, and document list. It also identifies that one piece of information is missing from the record. Ananya then asks in Telugu-English whether the placeholder list is complete. The guidance explains what the reference contains and reminds her to confirm current details with an official government source.
 
-## Technology
+No real scheme benefits, eligibility rules, deadlines, or document requirements are described in this example.
 
-### Used now
+## Tech stack
 
-- HTML5, CSS3, and vanilla JavaScript for the static website.
-- Markdown for documentation.
-- YAML for proposed data formats and the illustrative sample.
-- Relative paths make the site compatible with GitHub Pages. The current deployment is on Vercel.
+### Website
 
-### Proposed for later (not selected or implemented)
+- HTML
+- CSS
+- JavaScript
+- Vercel
 
-- A backend and its runtime.
-- Data storage and an API.
-- A scheme rules engine.
-- An IndicEval evaluation runner and test tooling.
+### Data and documentation
 
-No backend technology has been selected.
+- YAML
+- Markdown
+
+### Backend and evaluation technologies
+
+- Python
+- FastAPI
+- pytest
+- PostgreSQL
+- Pluggable LLM providers
+- GitHub Actions
+
+These are the project's intended technical direction. They are not described as existing dependencies or working integrations.
 
 ## Repository structure
 
@@ -87,7 +96,7 @@ No backend technology has been selected.
 │   │   ├── add_or_update_scheme.md
 │   │   ├── bug_report.md
 │   │   ├── feature_request.md
-│   │   ├── propose_indiceval_test_case.md
+│   │   ├── propose_ai_answer_test_case.md
 │   │   └── research_task.md
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── assets/
@@ -118,7 +127,7 @@ No backend technology has been selected.
 └── SECURITY.md
 ```
 
-## Getting started
+## Local setup
 
 The website is static. It has no backend and needs no build step.
 
@@ -136,27 +145,13 @@ The website is static. It has no backend and needs no build step.
 
 You can also open `index.html` directly in a browser.
 
-## Contribution opportunities
+## Contributing
 
-All product work below is planned.
+All contributions should support the same project purpose and use source-aware, privacy-safe practices.
 
-### SchemeReady
+Scheme data contributions must include official government source links. Contributors must not invent scheme details, eligibility criteria, benefits, deadlines, or document requirements. Use fictional examples only when the purpose is illustration.
 
-- Research official sources for scheme references.
-- Document eligibility and document requirements from cited sources.
-- Help plan a review process and future backend.
-
-### IndicEval
-
-- Propose fictional test cases in Indian languages and code-mixed forms.
-- Define expected answer criteria and evaluation categories.
-- Help plan datasets and future evaluation tests.
-
-### Shared
-
-- Improve the website, documentation, and accessibility.
-- Review data formats and source-checking guidance.
-- Help with future testing, translations, and project planning.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for practical contribution steps.
 
 ## Good first contributions
 
@@ -167,41 +162,32 @@ These small tasks can be done without knowing the whole project:
 3. Check internal website links and report any broken path or anchor.
 4. Clarify one field in `docs/RULE_FORMAT.md` without adding real scheme details.
 5. Draft a short checklist for checking an official scheme source.
-6. Propose one fictional IndicEval case about an answer that lacks a source.
-7. Suggest consistent language and category names for future IndicEval cases.
-8. Document options and open questions for a future backend; do not build one.
+6. Propose one fictional AI answer test case about an answer that lacks a source.
+7. Suggest consistent language and category names for AI answer test cases.
+8. Document open questions for a future backend or evaluation process without adding one.
 9. Review the contribution guide for steps that need more detail.
 
-## Contribution workflow
+## Privacy and responsible AI
 
-1. Fork the repository.
-2. Create a branch for your change.
-3. Make the change and test it locally.
-4. Update related documentation.
-5. Push your branch and open a pull request.
+Do not add Aadhaar numbers, bank details, passwords, credentials, or unnecessary personal data. Use fictional examples and placeholders for illustrative material.
 
-Every scheme data contribution must include an official government source link. Larger changes should start with an issue. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+AI guidance must be distinguished from official government information. The project aims to evaluate answers against scheme references, but no evaluation result should be presented as validated evidence unless the relevant evaluation has been run and reviewed.
 
-## Data privacy and security
+Users should confirm current details through official government sources before applying.
 
-Do not add Aadhaar numbers, bank details, or personal data anywhere in the repository. Use fictional examples only. Do not commit credentials, API keys, or other secrets. Report security issues using the process in [SECURITY.md](SECURITY.md).
+## Roadmap
 
-## Responsible AI principles
-
-- Use official sources as the first reference.
-- Any future AI-generated explanation must be labelled separately from official information.
-- Do not claim AI accuracy without published evaluation results.
-- Users should confirm current details on the relevant official government website.
-
-## Roadmap summary
-
-- **Foundation:** Website and project documentation are implemented.
-- **Core development:** Scheme data review and guidance are planned.
-- **Evaluation improvements:** IndicEval datasets and evaluation are planned.
-- **Future expansion:** More state, language, and test case coverage is planned.
+1. Project foundation and repository structure
+2. Scheme information and guidance workflows
+3. Multilingual AI guidance and answer evaluation
+4. Testing, language coverage, and expansion
 
 See the [detailed roadmap](docs/ROADMAP.md).
 
-## License and acknowledgements
+## Disclaimer
 
-This project is released under the [MIT License](LICENSE). Contributions are guided by [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md), adapted from the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html).
+SchemeReady India is an independent open-source project. It is not affiliated with or endorsed by any government department or authority. It does not submit applications or verify government records. Eligibility and benefits cannot be guaranteed.
+
+## License
+
+This project is released under the [MIT License](LICENSE).

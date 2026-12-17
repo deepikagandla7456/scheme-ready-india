@@ -1,7 +1,7 @@
 ---
-name: Propose an IndicEval test case
+name: Propose an AI answer test case
 about: Suggest an illustrative AI answer evaluation case.
-title: "[IndicEval] "
+title: "[AI answer test] "
 labels: indic-eval
 assignees: ""
 ---

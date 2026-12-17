@@ -2,45 +2,54 @@
 
 ## Background
 
-Government schemes can be hard to find and understand. People may need to check eligibility, prepare documents, and confirm details with official sources before applying. AI systems may also give incomplete or incorrect answers, especially across Indian languages and Telugu-English code-mixed questions.
+Government scheme information can be difficult to find and interpret. A person may need to understand eligibility conditions, prepare relevant documents, identify missing information, and confirm current details with an official source.
 
-SchemeReady India is an independent open-source project. It is not an official government platform. It does not approve applications or verify government records.
+AI-generated answers can also be incomplete or unsupported, especially across Indian languages and Telugu-English code-mixed questions.
+
+SchemeReady India is an independent open-source project. It is not an official government platform and is not affiliated with or endorsed by a government authority.
 
 ## Problem
 
-Scheme information is spread across government sources and can be difficult to interpret. Applicants may not know which information is missing or which documents an official source requires. AI answers about schemes need a way to be checked against reliable references.
+Scheme information is spread across central and state government sources. Readers may not know which details are complete, which documents are associated with a scheme, or which source is authoritative.
 
-## Vision
+AI answers need a shared reference so they can be checked for accuracy, consistency, and source support.
 
-Make Indian government schemes easier to discover, check eligibility for, and understand document requirements before applying, while testing AI accuracy across Indian languages.
+## Project description
 
-## Objectives
+SchemeReady India aims to make Indian government schemes easier to discover, check eligibility for, and understand document requirements before applying, while testing AI accuracy across Indian languages.
 
-- Organize information about central and state schemes with official source links.
+## Project goals
+
+- Organize central and state scheme information with official source links.
 - Explain eligibility and document requirements in clear language.
-- Help people identify information they still need to confirm before applying.
-- Build IndicEval test cases that check AI answers against SchemeReady reference data.
-- Invite contributors to improve scheme data, documentation, and evaluation cases.
+- Help people identify information that may be missing.
+- Support multilingual AI guidance, including Indian languages and Telugu-English code-mixing.
+- Evaluate AI-generated answers against scheme reference information.
 
-No AI accuracy evaluation has been run yet.
+## Unified system
 
-## Scope
+Scheme reference information supports the full workflow:
 
-### SchemeReady
+- Scheme discovery
+- Eligibility guidance
+- Document guidance
+- Missing-information checks
+- Multilingual AI interaction
+- Answer evaluation
 
-The planned main module will cover scheme discovery, eligibility, document requirements, and missing information, using official sources.
+"SchemeReady" and "IndicEval" may remain as internal work-area labels. They do not describe separate products.
 
-### IndicEval
+## Example user journey
 
-The planned supporting module will include evaluation datasets and regression test cases for AI answers about schemes in Indian languages, including Telugu-English code-mixed questions. SchemeReady data is intended to serve as a reference for checking those answers.
+An illustrative person named Ananya Sharma explores a placeholder scheme record. She reviews the fictional source notes, eligibility questions, document list, and missing-information warning. She asks in Telugu-English about the missing information and receives guidance that clearly separates the reference from AI wording.
 
-### Current stage
-
-The static website, project documentation, contribution templates, and illustrative data formats are in place. Scheme discovery, eligibility guidance, document explanations, and IndicEval evaluation remain planned. No application, data service, real scheme records, or AI evaluation is implemented.
+This example is not based on real eligibility rules, benefits, deadlines, or document requirements.
 
 ## Out of scope
 
-- Approving applications or checking government records.
+- Submitting applications or checking government records.
+- Approving eligibility or guaranteeing benefits.
 - Replacing official government instructions or application portals.
-- Collecting Aadhaar numbers, bank details, or personal applicant information.
-- Presenting unverified scheme details or claiming AI accuracy has been validated.
+- Collecting Aadhaar numbers, bank details, passwords, or unnecessary personal information.
+- Presenting unverified scheme details as facts.
+- Claiming AI accuracy without evaluation evidence.
