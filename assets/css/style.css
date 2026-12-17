@@ -108,16 +108,6 @@ svg {
   transform: translateY(0);
 }
 
-.independence-note {
-  margin: 0;
-  padding: 0.55rem 1rem;
-  background: var(--color-ink);
-  color: var(--color-white);
-  text-align: center;
-  font-size: 0.84rem;
-  letter-spacing: 0.01em;
-}
-
 .site-header {
   position: relative;
   z-index: 2;
