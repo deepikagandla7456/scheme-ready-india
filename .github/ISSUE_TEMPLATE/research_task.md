@@ -2,7 +2,7 @@
 name: Research task
 about: Propose research that can support the project.
 title: "[Research] "
-labels: research
+labels: research, woc-2027
 assignees: ""
 ---
 
