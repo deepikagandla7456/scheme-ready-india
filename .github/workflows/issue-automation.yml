@@ -1,0 +1,33 @@
+name: Add project label and assignee to issues
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label-and-assign:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Add WOC label and assign project owner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          set -e
+
+          if ! gh api "repos/$GITHUB_REPOSITORY/labels/woc-2027" >/dev/null 2>&1; then
+            gh api \
+              --method POST \
+              "repos/$GITHUB_REPOSITORY/labels" \
+              -f name="woc-2027" \
+              -f color="5319E7" \
+              -f description="Elite Coders Winter of Code 2027"
+          fi
+
+          gh issue edit "$ISSUE_NUMBER" \
+            --repo "$GITHUB_REPOSITORY" \
+            --add-label "woc-2027" \
+            --add-assignee "deepikagandla7456"
