@@ -1,7 +1,7 @@
 ---
 name: Propose an AI answer test case
 about: Suggest an illustrative AI answer evaluation case.
-title: "[AI answer test] "
+title: "[ECWoC27][AI answer test] "
 labels: indic-eval, woc-2027
 assignees: ""
 ---

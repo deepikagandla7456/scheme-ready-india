@@ -1,7 +1,7 @@
 ---
 name: Bug report
 about: Report a problem with project content or behavior.
-title: "[Bug] "
+title: "[ECWoC27][Bug] "
 labels: bug, woc-2027
 assignees: ""
 ---
