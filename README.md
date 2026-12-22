@@ -1,6 +1,6 @@
 # SchemeReady India
 
-SchemeReady India is an open-source project selected for **Elite Coders Winter of Code 2027**. The project is ongoing.
+SchemeReady India is an open-source project selected for ***Elite Coders Winter of Code 2027***. The project is ongoing.
 
 The project helps people find and understand Indian government schemes. It also aims to check whether scheme information and AI answers are clear, useful, and supported by official sources.
 
