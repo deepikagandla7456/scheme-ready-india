@@ -26,7 +26,6 @@ https://scheme-ready-india.vercel.app/
 
 ## Run the website on your computer
 
-The website is a static HTML, CSS, and JavaScript project.
 
 1. Install [Git](https://git-scm.com/) and [Python](https://www.python.org/) if they are not already installed.
 2. Open a terminal.
