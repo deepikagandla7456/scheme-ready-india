@@ -47,7 +47,7 @@ The project is ongoing and welcomes contributions to:
 - AI answer test cases that check whether responses stay within the available evidence.
 - Documentation, bug reports, and project quality.
 
-See the [project overview](docs/PROJECT_OVERVIEW.md) and [roadmap](docs/ROADMAP.md) for more context.
+See the [roadmap](docs/ROADMAP.md) for planned development directions and the [scheme record format](docs/RULE_FORMAT.md) for scheme data requirements.
 
 ## Elite Coders Winter of Code 2027
 
