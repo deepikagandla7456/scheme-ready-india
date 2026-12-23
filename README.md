@@ -11,6 +11,8 @@ SchemeReady India is an open-source project that aims to make Indian government 
 **[Report a bug or suggest an idea](https://github.com/deepikagandla7456/scheme-ready-india/issues)** ·
 **[Contribute](CONTRIBUTING.md)**
 
+> 🎉 **Program update:** SchemeReady India has been selected for **Elite Coders Winter of Code 2027**. Official contribution level names and criteria will be added here when they are announced.
+
 ---
 
 ## About the project
@@ -48,14 +50,6 @@ The project is ongoing and welcomes contributions to:
 - Documentation, bug reports, and project quality.
 
 See the [roadmap](docs/ROADMAP.md) for planned development directions and the [scheme record format](docs/RULE_FORMAT.md) for scheme data requirements.
-
-## Elite Coders Winter of Code 2027
-
-SchemeReady India has been selected for **Elite Coders Winter of Code 2027**. Contributors are welcome to explore the project and help improve it through focused, well-documented contributions.
-
-### Contribution levels
-
-Official contribution level names and criteria have not been shared yet. This section will be updated when they become available. Until then, check each issue for its current scope and instructions rather than assuming a level or label.
 
 ## Get involved
 
