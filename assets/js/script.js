@@ -4,7 +4,16 @@ const navigationToggle = document.querySelector(".nav-toggle");
 if (navigation && navigationToggle) {
   const mobileNavigation = window.matchMedia("(max-width: 48rem)");
 
-  const syncNavigation = () => {
+  const closeNavigation= ({returnFocus=false}={}) =>{
+    navigation.hidden=true;
+    navigationToggle.setAttribute("aria-expanded","false");
+    navigationToggle.setAttribute("aria-label","Open navigation");
+    if(returnFocus){
+      window.requestAnimationFrame(() => navigationToggle.focus({preventScroll : true}));
+    }
+  }
+
+  const syncNavigation = () => { 
     const isMobile = mobileNavigation.matches;
     navigationToggle.hidden = !isMobile;
     navigation.hidden = isMobile;
@@ -25,10 +34,7 @@ if (navigation && navigationToggle) {
     }
 
     if (event.target.closest("a")) {
-      navigation.hidden = true;
-      navigationToggle.setAttribute("aria-expanded", "false");
-      navigationToggle.setAttribute("aria-label", "Open navigation");
-      window.requestAnimationFrame(() => navigationToggle.focus({ preventScroll: true }));
+     closeNavigation({returnFocus: true});
     }
   });
 
