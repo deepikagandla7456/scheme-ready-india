@@ -12,6 +12,8 @@ Its design brings together scheme discovery, eligibility guidance, document requ
 
 Scheme reference information connects these areas and provides a common basis for comparing AI-generated answers.
 
+See the [overview](docs/PROJECT_OVERVIEW.md) for more details.
+
 ## The problem
 
 Government scheme information is spread across central and state sources. People may find it difficult to understand eligibility conditions, identify required documents, and determine what information they need before applying.
@@ -102,7 +104,7 @@ For larger changes, open an issue first to discuss the scope.
 - Pluggable LLM providers
 - GitHub Actions
 
-Backend and evaluation technologies describe the project's intended technical direction. They are not existing dependencies or working integrations of the static website.
+Backend and evaluation technologies describe the project's intended technical direction. They are not existing dependencies or working integrations of the static website. See the [format](docs/RULE_FORMAT.md) for the YAML files of the scheme records.
 
 ## Run locally
 
