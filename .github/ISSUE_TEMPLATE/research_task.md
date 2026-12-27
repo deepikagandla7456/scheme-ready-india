@@ -1,8 +1,8 @@
 ---
 name: Research task
 about: Propose research that can support the project.
-title: "[Research] "
-labels: research
+title: "[ECWoC27][Research] "
+labels: research, woc-2027
 assignees: ""
 ---
 

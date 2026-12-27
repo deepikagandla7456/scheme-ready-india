@@ -1,215 +1,90 @@
 # SchemeReady India
 
-> Making Indian government schemes easier to discover, check eligibility for, and understand document requirements before applying, while testing AI accuracy across Indian languages.
+### Discover schemes. Understand requirements. Check answers against evidence.
 
-[Visit the website](https://scheme-ready-india.vercel.app/) · [GitHub repository](https://github.com/deepikagandla7456/scheme-ready-india)
+SchemeReady India is an open-source project that aims to make Indian government schemes easier to find and understand. It brings together scheme references, eligibility and document guidance, multilingual questions, and ways to evaluate AI answers against reliable sources.
 
-## About SchemeReady India
+> SchemeReady India is an independent project, not a government website. It does not submit applications, verify applications, or guarantee eligibility or benefits.
 
-SchemeReady India is an independent open-source project focused on making government scheme information easier to find and understand.
+**[View the project](https://scheme-ready-india.vercel.app/)** ·
+**[GitHub repository](https://github.com/deepikagandla7456/scheme-ready-india)** ·
+**[Report a bug or suggest an idea](https://github.com/deepikagandla7456/scheme-ready-india/issues)** ·
+**[Contribute](CONTRIBUTING.md)**
 
-Its design brings together scheme discovery, eligibility guidance, document requirements, missing-information checks, multilingual AI guidance, and answer evaluation in one connected system.
+> 🎉 **Program update:** SchemeReady India has been selected for **Elite Coders Winter of Code 2027**. Official contribution level names and criteria will be added here when they are announced.
 
-Scheme reference information connects these areas and provides a common basis for comparing AI-generated answers.
+---
 
+## About the project
+
+Information about government schemes can be spread across many central and state government sources. People may have difficulty understanding eligibility conditions, preparing the right documents, or knowing which details still need to be confirmed. AI-generated guidance also needs to be checked so that unsupported claims are not presented as facts.
+
+SchemeReady India is being developed to bring source-based scheme information and careful answer evaluation together in one connected project.
 See the [overview](docs/PROJECT_OVERVIEW.md) for more details.
 
-## The problem
+## Our goals
 
-Government scheme information is spread across central and state sources. People may find it difficult to understand eligibility conditions, identify required documents, and determine what information they need before applying.
+- Make central and state government scheme information easier to discover.
+- Explain eligibility conditions and document requirements in clear language.
+- Identify missing or uncertain information instead of guessing.
+- Support questions in Indian languages, including Telugu-English code-mixed questions.
+- Compare AI-generated answers with scheme references and their official sources.
 
-AI guidance can help explain information, but its answers need to be checked against reliable sources.
+## How the project works
 
-## Project goals
+1. **Discover:** Find information about a central or state scheme.
+2. **Check the reference:** Review scheme details backed by an official government source.
+3. **Understand requirements:** Explore eligibility and document information, including details that may be missing.
+4. **Ask in your language:** Work toward guidance for questions in Indian languages.
+5. **Evaluate answers:** Check AI-generated responses against scheme references for source support and unsupported claims.
 
-The project aims to:
+These are project goals and work areas; they do not mean that every capability is currently available. Always confirm current scheme information with the official government source.
+See the [format](docs/RULE_FORMAT.md) for the YAML files of the scheme records.
+## Current focus
 
-- Make central and state government schemes easier to discover.
-- Explain eligibility and document requirements using scheme reference information.
-- Help identify information that may be missing.
-- Support questions in Indian languages, including Telugu-English code-mixed language.
-- Compare AI-generated answers against scheme references.
-- Keep official sources visible and distinguish them from AI guidance.
+The project is ongoing and welcomes contributions to:
 
-## How the system is designed
+- Scheme information with official source links and verification dates.
+- Clear, accessible explanations and interface improvements.
+- Indian-language coverage and Telugu-English code-mixed examples.
+- AI answer test cases that check whether responses stay within the available evidence.
+- Documentation, bug reports, and project quality.
 
-Scheme reference information is intended to connect each part of the workflow:
+See the [roadmap](docs/ROADMAP.md) for planned development directions and the [scheme record format](docs/RULE_FORMAT.md) for scheme data requirements.
 
-1. **Scheme discovery:** The system is designed to help a person find relevant central and state government schemes.
-2. **Eligibility and documents:** Reference information provides the basis for explaining scheme conditions and document requirements.
-3. **Missing information:** The workflow aims to identify details that may need confirmation before applying.
-4. **Multilingual guidance:** The design includes support for questions in Indian languages.
-5. **Answer evaluation:** AI-generated answers are compared against scheme references for accuracy, consistency, and source support.
+## Get involved
 
-The system does not submit applications, contact government authorities, or verify government records.
+New to the project? Start here:
 
-## System architecture
+1. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+2. Browse [open issues](https://github.com/deepikagandla7456/scheme-ready-india/issues) or open an issue to report a bug or discuss a larger idea.
+3. Choose a focused task and check the issue discussion before starting, so work is not duplicated.
+4. Make your change, check it locally, and open a pull request with a clear explanation.
 
-Scheme reference information is at the centre of the architecture. Official government sources provide its evidence. The reference information is designed to support scheme discovery and guidance, while answer evaluation compares AI-generated answers against the same references.
+For detailed setup, data guidance, and pull request expectations, see the [contribution guide](CONTRIBUTING.md).
 
-See the [System Architecture](docs/ARCHITECTURE.md) for the design and diagram.
+## Preview the project on your computer
 
-## Example user journey
-
-The following example is fictional. It illustrates a possible interaction and does not describe real scheme rules or existing project functionality.
-
-Ananya Sharma is exploring a fictional government scheme. She looks at a placeholder record containing source notes, eligibility questions, and a document list. One detail is marked as missing.
-
-The example illustrates how she might ask in Telugu-English whether the placeholder list is complete. The example guidance distinguishes the reference information from AI-generated wording and reminds her to confirm details through an official government source.
-
-No real scheme benefits, eligibility rules, deadlines, or document requirements are described here.
-
-## Areas for contribution
-
-Contributors can help improve different areas of the same project:
-
-- **Scheme information:** Find official government sources and organize scheme information.
-- **Eligibility and documents:** Structure scheme conditions and document requirements using official sources.
-- **Multilingual AI evaluation:** Create fictional test cases and evaluation criteria for Indian languages.
-- **Data and documentation:** Improve YAML formats, architecture notes, and contributor guides.
-- **Website and accessibility:** Improve mobile layouts, keyboard navigation, and content clarity.
-- **Technical design:** Research and document options for the system architecture.
-
-### Good first contributions
-
-- Fix a broken link or improve a website section.
-- Review documentation and suggest clearer wording.
-- Improve keyboard accessibility or mobile layouts.
-- Review the scheme YAML template.
-- Suggest a fictional AI answer test case with criteria for evaluating the answer.
-- Identify an official source and suggest how its scheme information could be structured.
-
-For larger changes, open an issue first to discuss the scope.
-
-## Tech stack
-
-### Website
-
-- HTML
-- CSS
-- JavaScript
-- Vercel
-
-### Data and documentation
-
-- YAML
-- Markdown
-
-### Backend and evaluation technologies
-
-- Python
-- FastAPI
-- pytest
-- PostgreSQL
-- Pluggable LLM providers
-- GitHub Actions
-
-Backend and evaluation technologies describe the project's intended technical direction. They are not existing dependencies or working integrations of the static website. See the [format](docs/RULE_FORMAT.md) for the YAML files of the scheme records.
-
-## Run locally
-
-The repository website uses static HTML, CSS, and JavaScript. No build step is required.
-
-**1. Clone the repository**
+You need [Git](https://git-scm.com/) and [Python](https://www.python.org/).
 
 ```bash
 git clone https://github.com/deepikagandla7456/scheme-ready-india.git
 cd scheme-ready-india
-```
-
-**2. Start a local server**
-
-```bash
 python -m http.server 8000
 ```
 
-On Windows, use `py -m http.server 8000` if `python` is not available on your PATH.
+On Windows, run `py -m http.server 8000` if `python` does not work. Then open http://localhost:8000 in your browser. Press `Ctrl+C` in the terminal to stop the local server.
 
-**3. Open the website**
+## Important information
 
-Visit [http://localhost:8000](http://localhost:8000).
+- SchemeReady India is not affiliated with or endorsed by a government authority.
+- Do not rely on this project as a substitute for official scheme instructions.
+- Do not invent scheme rules, benefits, deadlines, eligibility criteria, or document requirements.
+- Never share Aadhaar numbers, bank details, passwords, or other personal information in issues, examples, or pull requests.
+- AI guidance and test cases are not proof of validated AI accuracy. Verify important details with official sources.
 
-Press `Ctrl+C` to stop the server.
-
-## Project structure
-
-```text
-scheme-ready-india/
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── add_or_update_scheme.md
-│   │   ├── bug_report.md
-│   │   ├── feature_request.md
-│   │   ├── propose_ai_answer_test_case.md
-│   │   └── research_task.md
-│   └── PULL_REQUEST_TEMPLATE.md
-├── assets/
-│   ├── css/
-│   │   ├── .gitkeep
-│   │   └── style.css
-│   ├── images/
-│   │   └── .gitkeep
-│   └── js/
-│       ├── .gitkeep
-│       └── script.js
-├── data/
-│   ├── indic-eval/
-│   │   └── sample-test-case.yaml
-│   └── schemes/
-│       └── _template.yaml
-├── docs/
-│   ├── ARCHITECTURE.md
-│   ├── PROJECT_OVERVIEW.md
-│   ├── ROADMAP.md
-│   └── RULE_FORMAT.md
-├── .gitignore
-├── CODE_OF_CONDUCT.md
-├── CONTRIBUTING.md
-├── index.html
-├── LICENSE
-├── README.md
-└── SECURITY.md
-```
-
-The YAML files provide templates and illustrative examples. They should not be treated as verified government scheme records or actual AI evaluation results.
-
-## Contributing
-
-Contributions from students, developers, researchers, and other interested contributors are welcome.
-
-1. Explore the repository and check existing issues.
-2. Discuss larger changes through an issue.
-3. Fork the repository and create a separate branch.
-4. Make your changes and check them locally.
-5. Open a pull request with a clear description and relevant checks.
-
-Read the [Contribution Guide](CONTRIBUTING.md) before submitting a contribution. Please also follow the [Code of Conduct](CODE_OF_CONDUCT.md).
-
-## Privacy and responsible AI
-
-- Use official government sources for scheme information.
-- Do not invent eligibility rules, benefits, deadlines, or document requirements.
-- Do not include Aadhaar numbers, bank details, passwords, credentials, or unnecessary personal information.
-- Keep AI-generated guidance distinct from official government information.
-- Do not present AI answers as validated without supporting evidence and an evaluation that has been run and reviewed.
-
-For security concerns, follow the instructions in [SECURITY.md](SECURITY.md).
-
-## Roadmap
-
-The project focuses on four areas of development:
-
-1. Project foundation and repository structure.
-2. Scheme information and guidance workflows.
-3. Multilingual AI guidance and answer evaluation.
-4. Testing, language coverage, and expansion.
-
-See the [detailed roadmap](docs/ROADMAP.md).
-
-## Disclaimer
-
-SchemeReady India is an independent open-source project. It is not affiliated with or endorsed by any government department or authority. It does not submit applications, verify government records, or guarantee eligibility or benefits. Always confirm scheme details through official government sources.
+For security concerns, see [SECURITY.md](SECURITY.md).
 
 ## License
 
-Released under the [MIT License](LICENSE).
+SchemeReady India is released under the [MIT License](LICENSE).

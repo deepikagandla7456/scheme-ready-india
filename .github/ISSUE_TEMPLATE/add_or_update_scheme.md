@@ -1,8 +1,8 @@
 ---
 name: Add or update scheme information
 about: Propose a scheme record or a correction.
-title: "[Scheme data] "
-labels: scheme-data
+title: "[ECWoC27][Scheme data] "
+labels: scheme-data, woc-2027
 assignees: ""
 ---
 

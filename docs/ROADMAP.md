@@ -2,12 +2,12 @@
 
 ## 1. Project foundation and repository structure
 
-The project is establishing clear documentation, contribution paths, review templates, and a static website. Reusable scheme and evaluation formats support source-aware work.
+The project is establishing clear documentation, contribution paths, review templates, and source-aware scheme and evaluation formats.
 
 Development directions include:
 
 - Keep project language consistent.
-- Improve the static website and accessibility.
+- Improve the project experience and accessibility.
 - Maintain practical contribution and security guidance.
 - Preserve placeholders and fictional safeguards.
 

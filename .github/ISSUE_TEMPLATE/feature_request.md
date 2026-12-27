@@ -1,8 +1,8 @@
 ---
 name: Feature request
 about: Suggest a project improvement.
-title: "[Feature] "
-labels: enhancement
+title: "[ECWoC27][Feature] "
+labels: enhancement, woc-2027
 assignees: ""
 ---
 
