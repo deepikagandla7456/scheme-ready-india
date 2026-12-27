@@ -20,6 +20,7 @@ SchemeReady India is an open-source project that aims to make Indian government 
 Information about government schemes can be spread across many central and state government sources. People may have difficulty understanding eligibility conditions, preparing the right documents, or knowing which details still need to be confirmed. AI-generated guidance also needs to be checked so that unsupported claims are not presented as facts.
 
 SchemeReady India is being developed to bring source-based scheme information and careful answer evaluation together in one connected project.
+See the [overview](docs/PROJECT_OVERVIEW.md) for more details.
 
 ## Our goals
 
@@ -38,7 +39,7 @@ SchemeReady India is being developed to bring source-based scheme information an
 5. **Evaluate answers:** Check AI-generated responses against scheme references for source support and unsupported claims.
 
 These are project goals and work areas; they do not mean that every capability is currently available. Always confirm current scheme information with the official government source.
-
+See the [format](docs/RULE_FORMAT.md) for the YAML files of the scheme records.
 ## Current focus
 
 The project is ongoing and welcomes contributions to:
